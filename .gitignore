@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+.env
+results/
+results_ridge_submission/
+*.pdf
+*.png
+*.npz
+*.csv
